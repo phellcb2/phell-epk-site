@@ -349,6 +349,9 @@
   }
   .badge-confirmed{ background:var(--accent-soft); color:var(--accent); }
   .badge-soon{ background:var(--accent-2-soft); color:var(--accent-2); }
+  /* site-agenda: shows do mês que já rolaram */
+  .agenda-row.passado .agenda-date,.agenda-row.passado .agenda-event,.agenda-row.passado .agenda-city{ text-decoration:line-through; opacity:.55; }
+  .badge-done{ background:transparent; color:var(--muted); border:1px solid currentColor; }
 
   .agenda-panel{
     display:flex; background:var(--bg-raised); border:1px solid var(--line);
@@ -600,6 +603,22 @@
           <div class="agenda-photo-fade"></div>
         </div>
         <div class="agenda-list reveal-stagger">
+          <div class="agenda-row passado">
+            <div class="agenda-date">04 DEZ</div>
+            <div>
+              <div class="agenda-event">Synth Flow</div>
+              <div class="agenda-city">Curitiba, PR</div>
+            </div>
+            <span class="badge badge-done">Realizado</span>
+          </div>
+          <div class="agenda-row passado">
+            <div class="agenda-date">05 DEZ</div>
+            <div>
+              <div class="agenda-event">Festa privada</div>
+              <div class="agenda-city">Curitiba, PR</div>
+            </div>
+            <span class="badge badge-done">Realizado</span>
+          </div>
           <div class="agenda-row">
             <div class="agenda-date">19 DEZ</div>
             <div>
